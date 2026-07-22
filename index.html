@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GitHub Profile Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <img
+                src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png"
+                alt="GitHub Logo"
+            >
+
+            <h1>GitHub Profile Analyzer</h1>
+
+        </div>
+
+        <button id="themeToggle">🌙</button>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- Search Section -->
+
+        <section class="search-section">
+
+            <h2>Analyze Any GitHub Profile</h2>
+
+            <p>
+                Enter a GitHub username to explore profile information
+                and developer statistics.
+            </p>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="usernameInput"
+                    placeholder="Enter GitHub username...">
+
+                <button id="searchButton">
+                    Analyze
+                </button>
+
+            </div>
+
+            <p id="errorMessage"></p>
+
+        </section>
+
+
+        <!-- Profile Section -->
+
+        <section class="profile-section">
+
+            <div class="profile-card">
+
+                <img
+                    id="profileImage"
+                    src=""
+                    alt="GitHub Profile"
+                >
+
+                <div class="profile-info">
+
+                    <h2 id="profileName">
+                        User Name
+                    </h2>
+
+                    <p id="profileUsername">
+                        @username
+                    </p>
+
+                    <p id="profileBio">
+                        User bio will appear here.
+                    </p>
+
+                    <a
+                        id="githubLink"
+                        href="#"
+                        target="_blank"
+                    >
+                        View GitHub Profile →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Statistics -->
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+
+                    <h3 id="repositories">
+            
+                    </h3>
+
+                    <p>Repositories</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <h3 id="followers">
+                        
+                    </h3>
+
+                    <p>Followers</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <h3 id="following">
+                        
+                    </h3>
+
+                    <p>Following</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <h3 id="gists">
+                        
+                    </h3>
+
+                    <p>Public Gists</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Repositories -->
+
+            <section class="repositories-section">
+
+                <h2>Popular Repositories</h2>
+
+                <div
+                    class="repositories-container"
+                    id="repositoriesContainer"
+                >
+
+                </div>
+
+            </section>
+
+
+            <!-- Languages -->
+
+            <section class="languages-section">
+
+                <h2>Programming Languages</h2>
+
+                <div
+                    class="languages-container"
+                    id="languagesContainer"
+                >
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Built with HTML, CSS and JavaScript
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
